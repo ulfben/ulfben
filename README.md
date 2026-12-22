@@ -1,6 +1,6 @@
 ### Ulf Benjaminsson
 
-<a href="https://ulfbenjaminsson.com/"><img align="right" width="230" src="ascii-eye.gif" alt="An ASCII eye looking around and blinking"></a>
+<a href="https://ulfbenjaminsson.com/"><img align="right" width="230" src="ascii-eye-dark.gif" alt="An ASCII eye looking around and blinking"></a>
 
 Open-source developer and game programming lecturer at Uppsala University. I made games for the web when `XMLHttpRequest` was hot shit, and I've been teaching on Gotland since 2008.
 
