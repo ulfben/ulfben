@@ -8,7 +8,7 @@ I teach people to write code for a living, but I haven't written a line myself i
 
 After three years of rebuilding our education to be AI-robust[^1], I'm now wondering whether I've solved the wrong problem. **What even is a programmer anymore? What is meaningful to learn in an age of AI?**
 
-(I'm about to give a workshop on applying for your first job. So, you know... send help? :D)
+(I'm about to give a workshop on applying for your first job. So, you know... send help?)
 
 [Teaching portfolio](https://github.com/ulfben/teaching-game-programming) · [University profile](https://www.katalog.uu.se/profile/?id=N12-2450) · [WordPress plugins](https://profiles.wordpress.org/ulfben/#content-plugins) · [Website](https://ulfbenjaminsson.com/)
 
