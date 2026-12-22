@@ -10,6 +10,6 @@ After three years of rebuilding our Game Programming minor to be AI-robust[^1], 
 
 (I'm about to give a workshop on applying for your first job. So, you know... send help? :D)
 
-[Teaching portfolio](https://github.com/ulfben/teaching-game-programming) · [WordPress plugins](https://profiles.wordpress.org/ulfben/#content-plugins) · [Website](https://ulfbenjaminsson.com/)
+[Teaching portfolio](https://github.com/ulfben/teaching-game-programming) · [University profile](https://www.katalog.uu.se/profile/?id=N12-2450) · [WordPress plugins](https://profiles.wordpress.org/ulfben/#content-plugins) · [Website](https://ulfbenjaminsson.com/)
 
 [^1]: **AI-robust:** Assume AI did the homework. Have students demonstrate what they know, individually and in person. More dialogue, less policing.
